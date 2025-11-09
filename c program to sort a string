@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <string.h> 
+void findLengthUsingStrlen(const char *str) {
+    size_t length = strlen(str); 
+    printf("Length of \"%s\" (strlen()): %zu\n", str, length);
+}
+void findLengthManually(const char *str) {
+    int count = 0;
+    while (str[count] != '\0') {
+        count++;
+    }
+    printf("Length of \"%s\" (manual loop): %d\n", str, count);
+}
+int main() {
+    char my_string[] = "Hello C Programming";
+ printf("--- Method 1: Built-in strlen() ---\n");
+    findLengthUsingStrlen(my_string);
+  printf("\n--- Method 2: Manual Loop ---\n");
+    findLengthManually(my_string);
+  return 0;
+}
